@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 3</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            margin-top: 50px;
+            margin-bottom: 40px;
+        }
+        header h2{
+            font-size: 46px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color:#666666 ;
+            font-weight: 400;
+            text-transform: uppercase;
+        }
+        header p{
+            color: #666666;
+            font-size: 18px;
+        }
+        header button{
+            background-color: #666666;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            font-size: 16px;
+        }
+    .container{
+      width: 100%;
+      display: flex;
+      padding: 0 10px;  
+      margin-bottom: 150px;
+    }
+   
+    .photo img{
+     width: 100%;
+     height: 100%;
+   object-fit: cover;
+  /* vertical-align: center; */
+
+    }
+    .column1, .column2 ,.column3 {
+     display: grid;
+     width: 50%;
+    min-height: 100vh;
+  }
+
+    .column1{
+       grid-template-rows: 43fr 10fr 9fr 23fr 15fr 6fr;
+
+    }
+      .column2{
+      grid-template-rows: 10fr 7fr 15fr 15fr 35fr 16fr;
+
+    }
+      .column3 {
+    grid-template-rows:    5fr 10fr 23fr 20fr 15fr 23fr;
+    }
+    
+    footer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        color: #666666;
+        margin-bottom: 50px;
+    }
+    footer .icon{
+        display: flex;
+        justify-content: center;
+        gap: 5px;
+        font-size: 25px;
+    }
+    footer p{
+        text-align: center;
+    }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Photolio</h2>
+        <p>A template made by w3.css for photographers.</p>
+        <button>Toggle Grid Padding</button>
+    </header>
+    <section class="container">
+        <div class="column1">
+            <div class="photo">
+                <img src="https://www.w3schools.com/w3images/rocks.jpg" alt="">
+            </div>
+            <div class="photo">
+                <img src="https://www.w3schools.com/w3images/sound.jpg" alt="">
+            </div>
+            <div class="photo">
+                <img src="https://www.w3schools.com/w3images/woods.jpg" alt="">
+            </div>
+            <div class="photo">
+                <img src="https://www.w3schools.com/w3images/rock.jpg" alt="">
+            </div>
+            <div class="photo">
+                <img src="https://www.w3schools.com/w3images/nature.jpg" alt="">
+            </div>
+            <div class="photo">
+                <img src="https://www.w3schools.com/w3images/mist.jpg" alt="">
+            </div>
+        </div>
+        <div class="column2">
+           <div class="photo">
+            <img src="https://www.w3schools.com/w3images/coffee.jpg" alt="">
+           </div>
+           <div class="photo">
+            <img src="https://www.w3schools.com/w3images/bridge.jpg" alt="">
+           </div>
+           <div class="photo">
+            <img src="https://www.w3schools.com/w3images/notebook.jpg" alt="">
+           </div>
+           <div class="photo">
+            <img src="https://www.w3schools.com/w3images/london.jpg" alt="">
+           </div>
+           <div class="photo">
+            <img src="https://www.w3schools.com/w3images/rocks.jpg" alt="">
+           </div>
+           <div class="photo">
+            <img src="https://www.w3schools.com/w3images/avatar_g.jpg" alt="">
+           </div>
+        </div>
+        <div class="column3">
+            <div class="photo">
+                <img src="https://www.w3schools.com/w3images/mist.jpg" alt="">
+            </div>
+            <div class="photo">
+                <img src="https://www.w3schools.com/w3images/workbench.jpg" alt="">
+            </div>
+            <div class="photo">
+                <img src="https://www.w3schools.com/w3images/gondol.jpg" alt="">
+            </div>
+            <div class="photo">
+                <img src="https://www.w3schools.com/w3images/skies.jpg" alt="">
+            </div>
+            <div class="photo">
+                <img src="https://www.w3schools.com/w3images/lights.jpg" alt="">
+            </div>
+            <div class="photo">
+                <img src="https://www.w3schools.com/w3images/workshop.jpg" alt="">
+            </div>
+
+        </div>
+
+
+    </section>
+<footer>
+    <div class="icon">
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-square-instagram"></i>
+      <i class="fa-brands fa-square-snapchat"></i>
+      <i class="fa-brands fa-pinterest"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-linkedin"></i>
+    </div>
+    <p>Powered by <span><a href="https://www.w3schools.com/w3css/default.asp">w3.css</a></span></p>
+</footer>
+</body>
+</html>
